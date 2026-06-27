@@ -1,0 +1,35 @@
+[2026-06-27 05:06:09 : INFO] - Re_Smush_It_Task with attachment ID : 11, auto created on : June 27, 2026 05:06:09 
+[2026-06-27 05:06:29 : INFO] - Re_Smush_It_Task with attachment ID : 12, auto created on : June 27, 2026 05:06:29 
+[2026-06-27 05:21:29 : INFO] - A total of 2 tasks of type smush found and will be processed in this iteration 
+[2026-06-27 05:21:29 : DEBUG] - Lock option (updraft_lock_smush, mx_options) was created in the database 
+[2026-06-27 05:21:29 : INFO] - Lock (updraft_lock_smush, mx_options) acquired after initialising the database 
+[2026-06-27 05:21:29 : INFO] - Processing task with ID : 3, and type 'smush' 
+[2026-06-27 05:21:29 : INFO] - Re_Smush_It_Task with attachment ID : 11, auto created on : June 27, 2026 05:06:09 
+[2026-06-27 05:21:29 : INFO] - File: Maxell-Logo-default.png, Compression quality: 92 
+[2026-06-27 05:21:31 : INFO] - Backing up the original image - 2026/06/Maxell-Logo-default-updraft-pre-smush-original.png 
+[2026-06-27 05:21:33 : INFO] - Successfully optimized the image - /Volumes/Emperical/Devel/Mike/Maxell-V2/wp-content/uploads/2026/06/Maxell-Logo-default.png.The file was compressed from 3.16 KB to 3.16 KB, saving 0 percent, using WP-Optimize 
+[2026-06-27 05:21:33 : INFO] - Completed processing task with ID : 3, and type 'smush' 
+[2026-06-27 05:21:33 : INFO] - Processing task with ID : 4, and type 'smush' 
+[2026-06-27 05:21:33 : INFO] - Re_Smush_It_Task with attachment ID : 12, auto created on : June 27, 2026 05:06:29 
+[2026-06-27 05:21:33 : INFO] - File: cropped-Maxell-Logo-default.png, Compression quality: 92 
+[2026-06-27 05:21:34 : INFO] - Backing up the original image - 2026/06/cropped-Maxell-Logo-default-updraft-pre-smush-original.png 
+[2026-06-27 05:21:35 : INFO] - Successfully optimized the image - /Volumes/Emperical/Devel/Mike/Maxell-V2/wp-content/uploads/2026/06/cropped-Maxell-Logo-default.png.The file was compressed from 5.98 KB to 3.04 KB, saving 49.11 percent, using WP-Optimize 
+[2026-06-27 05:21:35 : INFO] - Completed processing task with ID : 4, and type 'smush' 
+[2026-06-27 05:21:35 : INFO] - Lock option (updraft_lock_smush, mx_options) released 
+[2026-06-27 05:21:35 : INFO] - Successfully processed the queue (smush). 2 tasks were processed out of 2. 
+[2026-06-27 05:21:35 : INFO] - Lock option (updraft_lock_smush, mx_options) was deleted from the database 
+[2026-06-27 05:21:35 : INFO] - Cleaning up tasks of type (smush). A total of 2 tasks will be deleted. 
+[2026-06-27 05:57:40 : INFO] - Re_Smush_It_Task with attachment ID : 21, auto created on : June 27, 2026 05:57:40 
+[2026-06-27 06:03:20 : INFO] - A total of 1 tasks of type smush found and will be processed in this iteration 
+[2026-06-27 06:03:20 : DEBUG] - Lock option (updraft_lock_smush, mx_options) was created in the database 
+[2026-06-27 06:03:20 : INFO] - Lock (updraft_lock_smush, mx_options) acquired after initialising the database 
+[2026-06-27 06:03:20 : INFO] - Processing task with ID : 5, and type 'smush' 
+[2026-06-27 06:03:20 : INFO] - Re_Smush_It_Task with attachment ID : 21, auto created on : June 27, 2026 05:57:40 
+[2026-06-27 06:03:20 : INFO] - File: Maxell-warranty-banner-1.jpeg, Compression quality: 92 
+[2026-06-27 06:03:22 : INFO] - Backing up the original image - 2026/06/Maxell-warranty-banner-1-updraft-pre-smush-original.jpeg 
+[2026-06-27 06:03:28 : INFO] - Successfully optimized the image - /Volumes/Emperical/Devel/Mike/Maxell-V2/wp-content/uploads/2026/06/Maxell-warranty-banner-1.jpeg.The file was compressed from 114.23 KB to 114.22 KB, saving 0.01 percent, using WP-Optimize 
+[2026-06-27 06:03:28 : INFO] - Completed processing task with ID : 5, and type 'smush' 
+[2026-06-27 06:03:28 : INFO] - Lock option (updraft_lock_smush, mx_options) released 
+[2026-06-27 06:03:28 : INFO] - Successfully processed the queue (smush). 1 tasks were processed out of 1. 
+[2026-06-27 06:03:28 : INFO] - Lock option (updraft_lock_smush, mx_options) was deleted from the database 
+[2026-06-27 06:03:28 : INFO] - Cleaning up tasks of type (smush). A total of 1 tasks will be deleted. 

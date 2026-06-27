@@ -1,0 +1,37 @@
+[2026-06-27 04:41:27 : INFO] - Full Cache Purge triggered by action: after_switch_theme 
+[2026-06-27 04:56:16 : INFO] - Full Cache Purge triggered by action: after_switch_theme 
+[2026-06-27 05:07:29 : INFO] - Full Cache Purge triggered by action: customize_save_after 
+[2026-06-27 05:58:39 : INFO] - Cache for URL: https://maxell.localhost.com/elementor-15/ has been purged, triggered by action: save_post 
+[2026-06-27 05:58:39 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Elementor #15" has been purged, triggered by action: save_post 
+[2026-06-27 05:58:39 : INFO] - Cache for URL: https://maxell.localhost.com/elementor-15/ has been purged, triggered by action: save_post 
+[2026-06-27 05:58:39 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Elementor #15" has been purged, triggered by action: save_post 
+[2026-06-27 05:58:39 : INFO] - Cache for URL: https://maxell.localhost.com/elementor-15/ has been purged, triggered by action: save_post 
+[2026-06-27 05:58:39 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Elementor #15" has been purged, triggered by action: save_post 
+[2026-06-27 06:01:05 : INFO] - Cache for URL: https://maxell.localhost.com/elementor-15/ has been purged, triggered by action: save_post 
+[2026-06-27 06:01:05 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2026-06-27 06:01:41 : INFO] - Cache for URL: https://maxell.localhost.com/elementor-15/ has been purged, triggered by action: save_post 
+[2026-06-27 06:01:41 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2026-06-27 06:03:44 : INFO] - Cache for homepage has been purged due to change in the Homepage displays options, triggered by action: update_option_page_on_front 
+[2026-06-27 06:03:44 : INFO] - Cache for homepage has been purged due to changes in the Posts page options, triggered by action: update_option_page_for_posts 
+[2026-06-27 06:04:24 : INFO] - Cache for homepage has been purged due to changes in the Posts page options, triggered by action: update_option_page_for_posts 
+[2026-06-27 06:09:07 : INFO] - Cache for URL: https://maxell.localhost.com/ has been purged, triggered by action: save_post 
+[2026-06-27 06:09:07 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2026-06-27 06:14:34 : INFO] - Cache for URL: https://maxell.localhost.com/ has been purged, triggered by action: save_post 
+[2026-06-27 06:14:34 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2026-06-27 06:14:34 : INFO] - Cache for URL: https://maxell.localhost.com/ has been purged, triggered by action: save_post 
+[2026-06-27 06:14:34 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2026-06-27 06:14:34 : INFO] - Cache for URL: https://maxell.localhost.com/ has been purged, triggered by action: save_post 
+[2026-06-27 06:14:34 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2026-06-27 06:15:40 : INFO] - Cache for URL: https://maxell.localhost.com/ has been purged, triggered by action: save_post 
+[2026-06-27 06:15:40 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2026-06-27 06:15:40 : INFO] - Cache for URL: https://maxell.localhost.com/ has been purged, triggered by action: save_post 
+[2026-06-27 06:15:40 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2026-06-27 06:15:41 : INFO] - Cache for URL: https://maxell.localhost.com/ has been purged, triggered by action: save_post 
+[2026-06-27 06:15:41 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2026-06-27 06:17:58 : INFO] - Cache for URL: https://maxell.localhost.com/ has been purged, triggered by action: save_post 
+[2026-06-27 06:17:58 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2026-06-27 06:17:58 : INFO] - Cache for URL: https://maxell.localhost.com/ has been purged, triggered by action: save_post 
+[2026-06-27 06:17:58 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2026-06-27 06:17:59 : INFO] - Cache for URL: https://maxell.localhost.com/ has been purged, triggered by action: save_post 
+[2026-06-27 06:17:59 : INFO] - Cache for author page URL: https://maxell.localhost.com/author/devmaxell26/ associated with post_type: page and Title: "Home" has been purged, triggered by action: save_post 
+[2026-06-27 06:27:02 : INFO] - Full Cache Purge triggered by action: customize_save_after 

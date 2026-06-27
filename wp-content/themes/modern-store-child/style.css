@@ -1,0 +1,19 @@
+/*
+Theme Name: Modern Store Child
+Theme URI: https://example.com
+Description: Child theme for Modern Store - safe place for UI and template customizations
+Version: 1.0.0
+Author: Your Name
+Template: modern-store
+Text Domain: modern-store-child
+Domain Path: /languages
+License: GPL v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+*/
+
+/* 
+  Import parent theme styles first, then add your custom styles below.
+  Parent styles are automatically loaded via functions.php
+*/
+
+/* Your custom styles go here */
